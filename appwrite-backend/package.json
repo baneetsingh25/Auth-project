@@ -1,0 +1,12 @@
+{
+  "name": "appwrite-backend",
+  "version": "1.0.0",
+  "main": "seed-appwrite.js",
+  "scripts": {
+    "seed": "node seed-appwrite.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "node-appwrite": "^14.0.0"
+  }
+}

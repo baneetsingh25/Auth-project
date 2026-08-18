@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+custom-backend/node_modules/
+appwrite-backend/node_modules/
+
+# Local environment variables containing secrets (CRITICAL: Do not upload to GitHub!)
+custom-backend/.env
+appwrite-backend/.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
